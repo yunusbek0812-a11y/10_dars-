@@ -1,0 +1,26 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body {
+font-family: 'Courier New', Courier, monospace;
+}
+
+
+.todo-item {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 5px;   
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px; 
+}
+
+.list .todo-item {
+  width: calc(25% - 5px); 
+}
